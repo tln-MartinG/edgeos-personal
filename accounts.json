@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "accounts": [
+    {
+      "id": "team",
+      "kind": "team",
+      "label": "Toolineo-Team",
+      "environment": "edgeworks",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10"
+    }
+  ]
+}
