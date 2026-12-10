@@ -6,7 +6,7 @@ active: 2026-12-10
 state: running
 wakeup: tln-MartinG/edgeos-personal#1
 inventory: 2026-12-10
-abos: []
+abos: [{"repo": "toolineo-edgeworks/edgeos-practice", "pr": 3, "since": "2026-12-10", "station": "approval"}]
 braucht_dich: []
 ---
 
@@ -20,3 +20,4 @@ Erster Start am 10.12.2026.
 - Bestandsaufnahme 10.12.2026: außer dieser Session keine Session im Konto; nichts aufzunehmen.
 - services.md-Lücke (Claude Artifacts, Apps): die Person klärt selbst, kein Vorschlag angelegt.
 - Projekte und Koordinationen: keine.
+- 10.12.2026 Weckruf der stündlichen Suche: toolineo-edgeworks/edgeos-practice#3 als (b) „ohne Prüfer“ gemeldet. Frisch gelesen: Prüfer ist seit 11:00 UTC angefordert, Prüfbericht liegt vor; Fund war überholt, nichts zu tun. Übung aus der Einarbeitung, wartet auf Freigabe.
