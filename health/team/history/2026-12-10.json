@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "login": "tln-marting",
+  "run_at": "2026-12-10T09:50:45Z",
+  "trigger": "coach",
+  "session_url": "https://claude.ai/code/session_01Cpf75w2tHednaFSnCmdJ1i",
+  "account": "team",
+  "environment": "edgeworks",
+  "model": "claude-opus-5-5",
+  "edgeos_version": "1.2",
+  "edgeos_commit": "56a2c82906c27b04ee1d845b54f6599e0c2f3aab",
+  "min_version": "1.0",
+  "overall": "yellow",
+  "checks": [
+    {
+      "id": "edgeos-loaded",
+      "status": "ok",
+      "title": {
+        "de": "edgeOS geladen und aktuell",
+        "en": "edgeOS loaded and current"
+      },
+      "rule_id": "edgeos-required",
+      "stage": 2
+    },
+    {
+      "id": "personal-repo",
+      "status": "ok",
+      "title": {
+        "de": "Eigenes Repo vorhanden und beschreibbar",
+        "en": "Own repo present and writable"
+      }
+    },
+    {
+      "id": "environment",
+      "status": "ok",
+      "title": {
+        "de": "Umgebung edgeworks",
+        "en": "Environment edgeworks"
+      }
+    },
+    {
+      "id": "settings-valid",
+      "status": "ok",
+      "title": {
+        "de": "Einstellungen gültig",
+        "en": "Settings valid"
+      }
+    },
+    {
+      "id": "model-setting",
+      "status": "ok",
+      "title": {
+        "de": "Modell-Einstellung",
+        "en": "Model setting"
+      }
+    },
+    {
+      "id": "model-actual",
+      "status": "ok",
+      "title": {
+        "de": "Modell dieses Laufs",
+        "en": "Model of this run"
+      }
+    },
+    {
+      "id": "extensions-reviewed",
+      "status": "fail",
+      "title": {
+        "de": "Erweiterungen geprüft",
+        "en": "Extensions reviewed"
+      },
+      "rule_id": "reviewed-extensions",
+      "stage": 3,
+      "detail": {
+        "de": "Nicht in services.md gelistet: die MCP-Server „Claude Artifacts“ und „Apps (Widgets)“. 19 Skills der Organisation, „artifact-emulator“ und vier eingebaute Skills sind gesperrt nur in Sessions der Umgebung edgeworks (Hook, geprüft).",
+        "en": "Not listed in services.md: the MCP servers “Claude Artifacts” and “Apps (Widgets)”. 19 organisation skills, “artifact-emulator” and four built-in skills are blocked only in sessions of the environment edgeworks (hook, verified)."
+      },
+      "action": {
+        "label": {
+          "de": "Verzeichnis der Dienste öffnen",
+          "en": "Open the service directory"
+        },
+        "kind": "link",
+        "target": "https://github.com/toolineo-edgeworks/edgeos/blob/main/services.md"
+      },
+      "items": [
+        {
+          "name": "Claude Artifacts",
+          "kind": "mcp",
+          "sum": "cf7c68104b5da763",
+          "origin": "personal"
+        },
+        {
+          "name": "Apps (Widgets)",
+          "kind": "mcp",
+          "sum": "bf97942b3a2febb2",
+          "origin": "personal"
+        }
+      ],
+      "first_seen": "2026-12-10T09:50:45Z",
+      "deadline": "2026-12-17T09:50:45Z"
+    },
+    {
+      "id": "connector-github",
+      "status": "ok",
+      "title": {
+        "de": "Konnektor GitHub verbunden",
+        "en": "GitHub connector connected"
+      }
+    },
+    {
+      "id": "scheduled-task",
+      "status": "fail",
+      "title": {
+        "de": "Wöchentlicher Health Check",
+        "en": "Weekly health check"
+      },
+      "rule_id": "health-check-active",
+      "stage": 3,
+      "detail": {
+        "de": "Noch kein Ergebnis eines wöchentlichen Laufs in diesem Konto; der erste ist für Mittwoch geplant.",
+        "en": "No result of a weekly run in this account yet; the first one is scheduled for Wednesday."
+      },
+      "action": {
+        "label": {
+          "de": "Health Check einrichten",
+          "en": "Set up health check"
+        },
+        "kind": "app",
+        "target": "#coach"
+      },
+      "first_seen": "2026-12-10T09:50:45Z",
+      "deadline": "2026-12-17T09:50:45Z"
+    },
+    {
+      "id": "scheduled-task-config",
+      "status": "ok",
+      "title": {
+        "de": "Geplante Aufgabe eingerichtet",
+        "en": "Scheduled task set up"
+      }
+    },
+    {
+      "id": "edgeos-session-alive",
+      "status": "skipped",
+      "title": {
+        "de": "edgeOS-Session aktiv",
+        "en": "edgeOS session active"
+      }
+    },
+    {
+      "id": "orders-open",
+      "status": "ok",
+      "title": {
+        "de": "Keine hängenden Aufträge",
+        "en": "No stuck requests"
+      }
+    },
+    {
+      "id": "account-business",
+      "status": "ok",
+      "title": {
+        "de": "Kein privates Claude-Konto",
+        "en": "No private Claude account"
+      },
+      "rule_id": "account-business",
+      "stage": 2
+    },
+    {
+      "id": "inventory-due",
+      "status": "skipped",
+      "title": {
+        "de": "Bestandsaufnahme",
+        "en": "Inventory"
+      }
+    },
+    {
+      "id": "app-editors",
+      "status": "skipped",
+      "title": {
+        "de": "Editoren der Haupt-App",
+        "en": "Editors of the main app"
+      }
+    }
+  ],
+  "locks": [],
+  "deadline_misses": []
+}
