@@ -2,7 +2,7 @@
 account: team
 session: session_01Cpf75w2tHednaFSnCmdJ1i
 link: https://claude.ai/code/session_01Cpf75w2tHednaFSnCmdJ1i
-active: 2026-12-10
+active: 2026-12-11
 state: running
 wakeup: tln-MartinG/edgeos-personal#1
 inventory: 2026-12-10
@@ -21,3 +21,4 @@ Erster Start am 10.12.2026.
 - services.md-Lücke (Claude Artifacts, Apps): die Person klärt selbst, kein Vorschlag angelegt.
 - Projekte und Koordinationen: keine.
 - 10.12.2026 Weckruf der stündlichen Suche: toolineo-edgeworks/edgeos-practice#3 als (b) „ohne Prüfer“ gemeldet. Frisch gelesen: Prüfer ist seit 11:00 UTC angefordert, Prüfbericht liegt vor; Fund war überholt, nichts zu tun. Übung aus der Einarbeitung, wartet auf Freigabe.
+- 11.12.2026 Health Check nach Schritt 8 (daily) gestartet, Ergebnis gelb, keine Sperre (13a8e08); `extensions-reviewed` dort ok, weil „Claude Artifacts“ und „Apps“ in jener Session nicht geladen waren. Die Lücke in services.md besteht weiter. Session archiviert.
