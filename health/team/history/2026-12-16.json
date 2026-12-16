@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "login": "tln-marting",
-  "run_at": "2026-12-16T16:13:44Z",
+  "run_at": "2026-12-16T18:13:26Z",
   "trigger": "event",
-  "session_url": "https://claude.ai/code/session_01Cpf75rjxww1monj7YXVBN2",
+  "session_url": "https://claude.ai/code/session_01Cpf75tB55YwWYLm5GUEKUU",
   "account": "team",
   "environment": "edgeworks",
   "model": "claude-sonnet-5-5",
   "edgeos_version": "1.2",
-  "edgeos_commit": "f869a91f0d69d6f7f4990b2e0fdcccf46415a2f4",
+  "edgeos_commit": "15eba2e7bc74dd87175dded86a8d9717106678ef",
   "min_version": "1.0",
   "overall": "green",
   "checks": [
@@ -92,7 +92,11 @@
         "en": "Weekly health check"
       },
       "rule_id": "health-check-active",
-      "stage": 3
+      "stage": 3,
+      "detail": {
+        "de": "Der Wochenlauf vom 16.12.2026 07:52 (Berlin) ist laut Planer gelaufen und erfolgreich; sein Ergebnis wurde am selben Tag von einem Ereignislauf überschrieben, in der Historie steht deshalb kein Ergebnis mit trigger scheduled.",
+        "en": "The weekly run of 16.12.2026 07:52 (Berlin) ran successfully according to the scheduler; its result was overwritten the same day by an event run, so the history holds no result with trigger scheduled."
+      }
     },
     {
       "id": "scheduled-task-config",
