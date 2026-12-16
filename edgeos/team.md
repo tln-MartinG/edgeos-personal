@@ -7,7 +7,7 @@ state: running
 wakeup: tln-MartinG/edgeos-personal#1
 inventory: 2026-12-10
 abos: [{"repo": "toolineo-edgeworks/edgeos-practice", "pr": 3, "since": "2026-12-10", "station": "approval"}]
-braucht_dich: []
+braucht_dich: ["Lücke in health/procedure.md (Ergebnis des Wochenlaufs wird am selben Tag von einem Ereignislauf überschrieben) als Vorschlag an edgeOS melden?"]
 ---
 
 # edgeOS · Toolineo-Team
@@ -28,3 +28,4 @@ Erster Start am 10.12.2026.
 - 15.12.2026 15:13 UTC Health Check nach Ereignis (services.md geändert): gelb, keine Sperre (3a97f89). Session archiviert.
 - 15.12.2026 17:13 UTC Health Check nach Ereignis (services.md geändert): gelb, keine Sperre (2ecfef9). Session archiviert.
 - 16.12.2026 Erster Wochenlauf 06:53 UTC: grün (00bbac1). Danach Health Check nach Ereignis (rules.json, CLAUDE.md u. a. geändert): grün, keine Sperre (98935c6). Session archiviert.
+- 16.12.2026 16:13 UTC Health Check nach Ereignis: grün (bb35bb4). Befund der Prüf-Session, geprüft: history/2026-12-16.json (Wochenlauf 00bbac1) durch Ereignisläufe überschrieben (procedure.md Schritt 5). Ab 17.12. findet `scheduled-task` bis zum Wochenlauf 23.12. evtl. keinen Wochenlauf mehr. Session archiviert.
