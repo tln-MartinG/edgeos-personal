@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "login": "tln-marting",
-  "run_at": "2026-12-15T17:13:40Z",
-  "trigger": "event",
-  "session_url": "https://claude.ai/code/session_01Cpf75tFB8ttghDnv6FE8Yu",
+  "run_at": "2026-12-16T06:53:36Z",
+  "trigger": "scheduled",
+  "session_url": "https://claude.ai/code/session_01Cpf75uK8nkL3n4RD2XpBp3",
   "account": "team",
   "environment": "edgeworks",
-  "model": "claude-sonnet-5-5",
+  "model": "claude-opus-5-5",
   "edgeos_version": "1.2",
-  "edgeos_commit": "98d10fc9faec90e9ab352ce677c84f233b629399",
+  "edgeos_commit": "dee3797f209bde12d542e102d0b0858f1317b6f1",
   "min_version": "1.0",
-  "overall": "yellow",
+  "overall": "green",
   "checks": [
     {
       "id": "edgeos-loaded",
@@ -72,8 +72,8 @@
       "rule_id": "reviewed-extensions",
       "stage": 3,
       "detail": {
-        "de": "Alles Geladene ist in services.md gelistet. 19 Skills der Organisation, „artifact-emulator“ und vier eingebaute Skills sind gesperrt nur in Sessions der Umgebung edgeworks (Hook, geprüft). „Claude Artifacts“ und „Apps (Widgets)“ waren in dieser Session nicht geladen.",
-        "en": "Everything loaded is listed in services.md. 19 organisation skills, “artifact-emulator” and four built-in skills are blocked only in sessions of the environment edgeworks (hook, verified). “Claude Artifacts” and “Apps (Widgets)” were not loaded in this session."
+        "de": "Alles Geladene ist in services.md gelistet. 19 Skills der Organisation, „artifact-emulator“ und vier eingebaute Skills sind gesperrt nur in Sessions der Umgebung edgeworks (Hook, geprüft). Keine Konnektoren in dieser Session geladen.",
+        "en": "Everything loaded is listed in services.md. 19 organisation skills, “artifact-emulator” and four built-in skills are blocked only in sessions of the environment edgeworks (hook, verified). No connectors loaded in this session."
       }
     },
     {
@@ -86,34 +86,24 @@
     },
     {
       "id": "scheduled-task",
-      "status": "fail",
+      "status": "ok",
       "title": {
         "de": "Wöchentlicher Health Check",
         "en": "Weekly health check"
       },
       "rule_id": "health-check-active",
-      "stage": 3,
-      "detail": {
-        "de": "Noch kein Ergebnis eines wöchentlichen Laufs in diesem Konto; der erste ist für Mittwoch, 16.12.2026, geplant.",
-        "en": "No result of a weekly run in this account yet; the first one is scheduled for Wednesday, 16 December 2026."
-      },
-      "action": {
-        "label": {
-          "de": "Health Check einrichten",
-          "en": "Set up health check"
-        },
-        "kind": "app",
-        "target": "#coach"
-      },
-      "first_seen": "2026-12-10T09:50:45Z",
-      "deadline": "2026-12-17T09:50:45Z"
+      "stage": 3
     },
     {
       "id": "scheduled-task-config",
-      "status": "ok",
+      "status": "skipped",
       "title": {
         "de": "Geplante Aufgabe eingerichtet",
         "en": "Scheduled task set up"
+      },
+      "detail": {
+        "de": "Ein geplanter Lauf kann die geplanten Aufgaben des Kontos nicht auflisten; dieser Lauf selbst belegt mindestens eine.",
+        "en": "A scheduled run cannot list the scheduled tasks of the account; this run itself proves at least one."
       }
     },
     {
@@ -144,10 +134,14 @@
     },
     {
       "id": "inventory-due",
-      "status": "ok",
+      "status": "skipped",
       "title": {
         "de": "Bestandsaufnahme",
         "en": "Inventory"
+      },
+      "detail": {
+        "de": "Ein geplanter Lauf kann die Sessions des Kontos nicht auflisten.",
+        "en": "A scheduled run cannot list the sessions of the account."
       }
     },
     {

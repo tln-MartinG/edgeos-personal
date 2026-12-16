@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "login": "tln-marting",
+  "run_at": "2026-12-16T06:53:36Z",
+  "trigger": "scheduled",
+  "session_url": "https://claude.ai/code/session_01Cpf75uK8nkL3n4RD2XpBp3",
+  "account": "team",
+  "environment": "edgeworks",
+  "model": "claude-opus-5-5",
+  "edgeos_version": "1.2",
+  "edgeos_commit": "dee3797f209bde12d542e102d0b0858f1317b6f1",
+  "min_version": "1.0",
+  "overall": "green",
+  "checks": [
+    {
+      "id": "edgeos-loaded",
+      "status": "ok",
+      "title": {
+        "de": "edgeOS geladen und aktuell",
+        "en": "edgeOS loaded and current"
+      },
+      "rule_id": "edgeos-required",
+      "stage": 2
+    },
+    {
+      "id": "personal-repo",
+      "status": "ok",
+      "title": {
+        "de": "Eigenes Repo vorhanden und beschreibbar",
+        "en": "Own repo present and writable"
+      }
+    },
+    {
+      "id": "environment",
+      "status": "ok",
+      "title": {
+        "de": "Umgebung edgeworks",
+        "en": "Environment edgeworks"
+      }
+    },
+    {
+      "id": "settings-valid",
+      "status": "ok",
+      "title": {
+        "de": "Einstellungen gültig",
+        "en": "Settings valid"
+      }
+    },
+    {
+      "id": "model-setting",
+      "status": "ok",
+      "title": {
+        "de": "Modell-Einstellung",
+        "en": "Model setting"
+      }
+    },
+    {
+      "id": "model-actual",
+      "status": "ok",
+      "title": {
+        "de": "Modell dieses Laufs",
+        "en": "Model of this run"
+      }
+    },
+    {
+      "id": "extensions-reviewed",
+      "status": "ok",
+      "title": {
+        "de": "Erweiterungen geprüft",
+        "en": "Extensions reviewed"
+      },
+      "rule_id": "reviewed-extensions",
+      "stage": 3,
+      "detail": {
+        "de": "Alles Geladene ist in services.md gelistet. 19 Skills der Organisation, „artifact-emulator“ und vier eingebaute Skills sind gesperrt nur in Sessions der Umgebung edgeworks (Hook, geprüft). Keine Konnektoren in dieser Session geladen.",
+        "en": "Everything loaded is listed in services.md. 19 organisation skills, “artifact-emulator” and four built-in skills are blocked only in sessions of the environment edgeworks (hook, verified). No connectors loaded in this session."
+      }
+    },
+    {
+      "id": "connector-github",
+      "status": "ok",
+      "title": {
+        "de": "Konnektor GitHub verbunden",
+        "en": "GitHub connector connected"
+      }
+    },
+    {
+      "id": "scheduled-task",
+      "status": "ok",
+      "title": {
+        "de": "Wöchentlicher Health Check",
+        "en": "Weekly health check"
+      },
+      "rule_id": "health-check-active",
+      "stage": 3
+    },
+    {
+      "id": "scheduled-task-config",
+      "status": "skipped",
+      "title": {
+        "de": "Geplante Aufgabe eingerichtet",
+        "en": "Scheduled task set up"
+      },
+      "detail": {
+        "de": "Ein geplanter Lauf kann die geplanten Aufgaben des Kontos nicht auflisten; dieser Lauf selbst belegt mindestens eine.",
+        "en": "A scheduled run cannot list the scheduled tasks of the account; this run itself proves at least one."
+      }
+    },
+    {
+      "id": "edgeos-session-alive",
+      "status": "ok",
+      "title": {
+        "de": "edgeOS-Session aktiv",
+        "en": "edgeOS session active"
+      }
+    },
+    {
+      "id": "orders-open",
+      "status": "ok",
+      "title": {
+        "de": "Keine hängenden Aufträge",
+        "en": "No stuck requests"
+      }
+    },
+    {
+      "id": "account-business",
+      "status": "ok",
+      "title": {
+        "de": "Kein privates Claude-Konto",
+        "en": "No private Claude account"
+      },
+      "rule_id": "account-business",
+      "stage": 2
+    },
+    {
+      "id": "inventory-due",
+      "status": "skipped",
+      "title": {
+        "de": "Bestandsaufnahme",
+        "en": "Inventory"
+      },
+      "detail": {
+        "de": "Ein geplanter Lauf kann die Sessions des Kontos nicht auflisten.",
+        "en": "A scheduled run cannot list the sessions of the account."
+      }
+    },
+    {
+      "id": "app-editors",
+      "status": "skipped",
+      "title": {
+        "de": "Editoren der Haupt-App",
+        "en": "Editors of the main app"
+      }
+    }
+  ],
+  "locks": [],
+  "deadline_misses": []
+}
