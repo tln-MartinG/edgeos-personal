@@ -29,3 +29,4 @@ Erster Start am 10.12.2026.
 - 15.12.2026 17:13 UTC Health Check nach Ereignis (services.md geändert): gelb, keine Sperre (2ecfef9). Session archiviert.
 - 16.12.2026 Erster Wochenlauf 06:53 UTC: grün (00bbac1). Danach Health Check nach Ereignis (rules.json, CLAUDE.md u. a. geändert): grün, keine Sperre (98935c6). Session archiviert.
 - 16.12.2026 16:13 UTC Health Check nach Ereignis: grün (bb35bb4). Befund der Prüf-Session, geprüft: history/2026-12-16.json (Wochenlauf 00bbac1) durch Ereignisläufe überschrieben (procedure.md Schritt 5). Ab 17.12. findet `scheduled-task` bis zum Wochenlauf 23.12. evtl. keinen Wochenlauf mehr. Session archiviert.
+- 16.12.2026 18:13 UTC Health Check nach Ereignis (services.md geändert): grün, keine Sperre (7ae6f53). Session archiviert.
