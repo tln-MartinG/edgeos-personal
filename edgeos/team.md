@@ -2,7 +2,7 @@
 account: team
 session: session_01Cpf75w2tHednaFSnCmdJ1i
 link: https://claude.ai/code/session_01Cpf75w2tHednaFSnCmdJ1i
-active: 2026-12-16
+active: 2026-12-17
 state: running
 wakeup: tln-MartinG/edgeos-personal#1
 inventory: 2026-12-10
@@ -30,3 +30,4 @@ Erster Start am 10.12.2026.
 - 16.12.2026 Erster Wochenlauf 06:53 UTC: grün (00bbac1). Danach Health Check nach Ereignis (rules.json, CLAUDE.md u. a. geändert): grün, keine Sperre (98935c6). Session archiviert.
 - 16.12.2026 16:13 UTC Health Check nach Ereignis: grün (bb35bb4). Befund der Prüf-Session, geprüft: history/2026-12-16.json (Wochenlauf 00bbac1) durch Ereignisläufe überschrieben (procedure.md Schritt 5). Ab 17.12. findet `scheduled-task` bis zum Wochenlauf 23.12. evtl. keinen Wochenlauf mehr. Session archiviert.
 - 16.12.2026 18:13 UTC Health Check nach Ereignis (services.md geändert): grün, keine Sperre (7ae6f53). Session archiviert.
+- 17.12.2026 09:14 UTC Health Check nach Ereignis (rules.json, services.md, edgeos-guard u. a.): grün, keine Sperre (bf707a3). `scheduled-task` nur über Planer belegt (Überschreibungs-Lücke). Session archiviert.
