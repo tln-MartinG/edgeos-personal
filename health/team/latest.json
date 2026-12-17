@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "login": "tln-marting",
-  "run_at": "2026-12-16T18:13:26Z",
+  "run_at": "2026-12-17T09:14:04Z",
   "trigger": "event",
-  "session_url": "https://claude.ai/code/session_01Cpf75tB55YwWYLm5GUEKUU",
+  "session_url": "https://claude.ai/code/session_01Cpf75umQb9JfYCiHGm4kAy",
   "account": "team",
   "environment": "edgeworks",
   "model": "claude-sonnet-5-5",
   "edgeos_version": "1.2",
-  "edgeos_commit": "15eba2e7bc74dd87175dded86a8d9717106678ef",
+  "edgeos_commit": "e3ec328b129f675226fe96b4b67311c841233c96",
   "min_version": "1.0",
   "overall": "green",
   "checks": [
@@ -94,8 +94,8 @@
       "rule_id": "health-check-active",
       "stage": 3,
       "detail": {
-        "de": "Der Wochenlauf vom 16.12.2026 07:52 (Berlin) ist laut Planer gelaufen und erfolgreich; sein Ergebnis wurde am selben Tag von einem Ereignislauf überschrieben, in der Historie steht deshalb kein Ergebnis mit trigger scheduled.",
-        "en": "The weekly run of 16.12.2026 07:52 (Berlin) ran successfully according to the scheduler; its result was overwritten the same day by an event run, so the history holds no result with trigger scheduled."
+        "de": "Der Wochenlauf vom 16.12.2026 07:52 (Berlin) ist laut Planer gelaufen und erfolgreich; sein Ergebnis wurde am selben Tag von einem Ereignislauf überschrieben, in der Historie steht deshalb kein Ergebnis mit trigger scheduled. Der nächste Wochenlauf ist am 23.12.2026.",
+        "en": "The weekly run of 16.12.2026 07:52 (Berlin) ran successfully according to the scheduler; its result was overwritten the same day by an event run, so the history holds no result with trigger scheduled. The next weekly run is on 23.12.2026."
       }
     },
     {
