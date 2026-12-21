@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "login": "tln-marting",
+  "run_at": "2026-12-21T07:15:00Z",
+  "trigger": "event",
+  "session_url": "https://claude.ai/code/session_01Cpf75sgWcQE2xHCrCiKv2z",
+  "account": "team",
+  "environment": "edgeworks",
+  "model": "claude-sonnet-5-5",
+  "edgeos_version": "1.2",
+  "edgeos_commit": "38e8d210211c1438559655005dc62a02291b2f38",
+  "min_version": "1.0",
+  "overall": "green",
+  "checks": [
+    {
+      "id": "edgeos-loaded",
+      "status": "ok",
+      "title": {
+        "de": "edgeOS geladen und aktuell",
+        "en": "edgeOS loaded and current"
+      },
+      "rule_id": "edgeos-required",
+      "stage": 2
+    },
+    {
+      "id": "personal-repo",
+      "status": "ok",
+      "title": {
+        "de": "Eigenes Repo vorhanden und beschreibbar",
+        "en": "Own repo present and writable"
+      }
+    },
+    {
+      "id": "environment",
+      "status": "ok",
+      "title": {
+        "de": "Umgebung edgeworks",
+        "en": "Environment edgeworks"
+      }
+    },
+    {
+      "id": "settings-valid",
+      "status": "ok",
+      "title": {
+        "de": "Einstellungen gültig",
+        "en": "Settings valid"
+      }
+    },
+    {
+      "id": "model-setting",
+      "status": "ok",
+      "title": {
+        "de": "Modell-Einstellung",
+        "en": "Model setting"
+      }
+    },
+    {
+      "id": "model-actual",
+      "status": "ok",
+      "title": {
+        "de": "Modell dieses Laufs",
+        "en": "Model of this run"
+      }
+    },
+    {
+      "id": "extensions-reviewed",
+      "status": "ok",
+      "title": {
+        "de": "Erweiterungen geprüft",
+        "en": "Extensions reviewed"
+      },
+      "rule_id": "reviewed-extensions",
+      "stage": 3,
+      "detail": {
+        "de": "Alles Geladene ist in services.md gelistet oder in edgeworks gesperrt. Alle geladenen Skills außerhalb der freigegebenen Listen (Organisations- und eigene Skills mit Plugin-Präfix, „artifact-emulator“ und vier eingebaute Skills) sind gesperrt nur in Sessions der Umgebung edgeworks (Hook, geprüft: Exit 2 für jeden). Konnektoren: Atlassian, GitHub, Microsoft 365, Power BI, Databricks Genie, Zitierfest, Claude Docs, Claude Data, Claude Code Remote und Claude Meetings (genau fünf Werkzeuge) sind gelistet. Claude Artifacts und Apps waren in dieser Session nicht als Werkzeuge ermittelbar.",
+        "en": "Everything loaded is listed in services.md or blocked in edgeworks. All loaded skills outside the approved lists (organisation and own skills with a plugin prefix, “artifact-emulator” and four built-in skills) are blocked only in sessions of the environment edgeworks (hook, verified: exit 2 for each). Connectors Atlassian, GitHub, Microsoft 365, Power BI, Databricks Genie, Zitierfest, Claude Docs, Claude Data, Claude Code Remote and Claude Meetings (exactly five tools) are listed. Claude Artifacts and Apps could not be determined as tools in this session."
+      }
+    },
+    {
+      "id": "connector-github",
+      "status": "ok",
+      "title": {
+        "de": "Konnektor GitHub verbunden",
+        "en": "GitHub connector connected"
+      }
+    },
+    {
+      "id": "scheduled-task",
+      "status": "ok",
+      "title": {
+        "de": "Wöchentlicher Health Check",
+        "en": "Weekly health check"
+      },
+      "rule_id": "health-check-active",
+      "stage": 3,
+      "detail": {
+        "de": "Der Wochenlauf vom 16.12.2026 07:52 (Berlin) ist laut Planer erfolgreich gelaufen (letzter Start 16.12.2026); sein Ergebnis steht in der Git-Historie von main (Commit 00bbac1), nicht mehr in health/team/history/, weil ein Ereignislauf am selben Tag die Datei überschrieben hat. Der nächste Wochenlauf ist am 23.12.2026.",
+        "en": "The weekly run of 16.12.2026 07:52 (Berlin) ran successfully according to the scheduler (last start 16.12.2026); its result is in the git history of main (commit 00bbac1), no longer in health/team/history/ because an event run overwrote that file the same day. The next weekly run is on 23.12.2026."
+      }
+    },
+    {
+      "id": "scheduled-task-config",
+      "status": "ok",
+      "title": {
+        "de": "Geplante Aufgabe eingerichtet",
+        "en": "Scheduled task set up"
+      }
+    },
+    {
+      "id": "edgeos-session-alive",
+      "status": "ok",
+      "title": {
+        "de": "edgeOS-Session aktiv",
+        "en": "edgeOS session active"
+      }
+    },
+    {
+      "id": "orders-open",
+      "status": "ok",
+      "title": {
+        "de": "Keine hängenden Aufträge",
+        "en": "No stuck requests"
+      }
+    },
+    {
+      "id": "account-business",
+      "status": "ok",
+      "title": {
+        "de": "Kein privates Claude-Konto",
+        "en": "No private Claude account"
+      },
+      "rule_id": "account-business",
+      "stage": 2
+    },
+    {
+      "id": "inventory-due",
+      "status": "ok",
+      "title": {
+        "de": "Bestandsaufnahme",
+        "en": "Inventory"
+      }
+    },
+    {
+      "id": "app-editors",
+      "status": "skipped",
+      "title": {
+        "de": "Editoren der Haupt-App",
+        "en": "Editors of the main app"
+      },
+      "detail": {
+        "de": "Diese Session kann org-settings nicht lesen.",
+        "en": "This session cannot read org-settings."
+      }
+    }
+  ],
+  "locks": [],
+  "deadline_misses": []
+}

@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "login": "tln-marting",
-  "run_at": "2026-12-18T14:14:25Z",
+  "run_at": "2026-12-21T07:15:00Z",
   "trigger": "event",
-  "session_url": "https://claude.ai/code/session_01Cpf75trEn7LtQAEwzzgAYg",
+  "session_url": "https://claude.ai/code/session_01Cpf75sgWcQE2xHCrCiKv2z",
   "account": "team",
   "environment": "edgeworks",
   "model": "claude-sonnet-5-5",
   "edgeos_version": "1.2",
-  "edgeos_commit": "9420f4dd393df04c8e3507ef708a0f6b80fc9459",
+  "edgeos_commit": "38e8d210211c1438559655005dc62a02291b2f38",
   "min_version": "1.0",
   "overall": "green",
   "checks": [
@@ -72,8 +72,8 @@
       "rule_id": "reviewed-extensions",
       "stage": 3,
       "detail": {
-        "de": "Alles Geladene ist in services.md gelistet oder in edgeworks gesperrt. 20 Skills aus Plugins (Organisation und eigene Uploads), „artifact-emulator“ und vier eingebaute Skills sind gesperrt nur in Sessions der Umgebung edgeworks (Hook, geprüft). Neun gelistete Skills der Organisation (toolineo-bi, toolineo-bug-erfassung, toolineo-bug-severity-review, toolineo-bug-severity-batch-review, toolineo-ppt-builder, toolineo-provisionsdeal-erstellung, platform-boost-retro, move-tokr-coach, dutyradar) blockt der Hook ebenfalls, weil sie hier mit Plugin-Präfix laden. Konnektoren: Atlassian, GitHub, Microsoft 365, Power BI, Zitierfest, Claude Docs, Claude Data, Claude Code Remote und Claude Meetings (fünf Werkzeuge) sind gelistet. Die geladenen Plugins enthalten nur Skills.",
-        "en": "Everything loaded is listed in services.md or blocked in edgeworks. 20 skills from plugins (organisation and own uploads), “artifact-emulator” and four built-in skills are blocked only in sessions of the environment edgeworks (hook, verified). Nine listed organisation skills (toolineo-bi, toolineo-bug-erfassung, toolineo-bug-severity-review, toolineo-bug-severity-batch-review, toolineo-ppt-builder, toolineo-provisionsdeal-erstellung, platform-boost-retro, move-tokr-coach, dutyradar) are blocked by the hook as well, because they load here with a plugin prefix. Connectors Atlassian, GitHub, Microsoft 365, Power BI, Zitierfest, Claude Docs, Claude Data, Claude Code Remote and Claude Meetings (five tools) are listed. The loaded plugins contain skills only."
+        "de": "Alles Geladene ist in services.md gelistet oder in edgeworks gesperrt. Alle geladenen Skills außerhalb der freigegebenen Listen (Organisations- und eigene Skills mit Plugin-Präfix, „artifact-emulator“ und vier eingebaute Skills) sind gesperrt nur in Sessions der Umgebung edgeworks (Hook, geprüft: Exit 2 für jeden). Konnektoren: Atlassian, GitHub, Microsoft 365, Power BI, Databricks Genie, Zitierfest, Claude Docs, Claude Data, Claude Code Remote und Claude Meetings (genau fünf Werkzeuge) sind gelistet. Claude Artifacts und Apps waren in dieser Session nicht als Werkzeuge ermittelbar.",
+        "en": "Everything loaded is listed in services.md or blocked in edgeworks. All loaded skills outside the approved lists (organisation and own skills with a plugin prefix, “artifact-emulator” and four built-in skills) are blocked only in sessions of the environment edgeworks (hook, verified: exit 2 for each). Connectors Atlassian, GitHub, Microsoft 365, Power BI, Databricks Genie, Zitierfest, Claude Docs, Claude Data, Claude Code Remote and Claude Meetings (exactly five tools) are listed. Claude Artifacts and Apps could not be determined as tools in this session."
       }
     },
     {
@@ -94,8 +94,8 @@
       "rule_id": "health-check-active",
       "stage": 3,
       "detail": {
-        "de": "Der Wochenlauf vom 16.12.2026 07:52 (Berlin) ist laut Planer gelaufen und erfolgreich, sein Ergebnis (trigger scheduled, Commit 00bbac1) steht in der Git-Historie von main; in health/team/history/ steht es nicht mehr, weil ein Ereignislauf am selben Tag die Datei überschrieben hat. Der nächste Wochenlauf ist am 23.12.2026.",
-        "en": "The weekly run of 16.12.2026 07:52 (Berlin) ran successfully according to the scheduler; its result (trigger scheduled, commit 00bbac1) is in the git history of main, but no longer in health/team/history/ because an event run overwrote that file the same day. The next weekly run is on 23.12.2026."
+        "de": "Der Wochenlauf vom 16.12.2026 07:52 (Berlin) ist laut Planer erfolgreich gelaufen (letzter Start 16.12.2026); sein Ergebnis steht in der Git-Historie von main (Commit 00bbac1), nicht mehr in health/team/history/, weil ein Ereignislauf am selben Tag die Datei überschrieben hat. Der nächste Wochenlauf ist am 23.12.2026.",
+        "en": "The weekly run of 16.12.2026 07:52 (Berlin) ran successfully according to the scheduler (last start 16.12.2026); its result is in the git history of main (commit 00bbac1), no longer in health/team/history/ because an event run overwrote that file the same day. The next weekly run is on 23.12.2026."
       }
     },
     {
