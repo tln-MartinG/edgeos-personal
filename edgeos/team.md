@@ -2,7 +2,7 @@
 account: team
 session: session_01Cpf75w2tHednaFSnCmdJ1i
 link: https://claude.ai/code/session_01Cpf75w2tHednaFSnCmdJ1i
-active: 2026-12-21
+active: 2026-12-23
 state: running
 wakeup: tln-MartinG/edgeos-personal#1
 inventory: 2026-12-10
@@ -33,3 +33,4 @@ Erster Start am 10.12.2026.
 - 17.12.2026 09:14 UTC Health Check nach Ereignis (rules.json, services.md, edgeos-guard u. a.): grün, keine Sperre (bf707a3). `scheduled-task` nur über Planer belegt (Überschreibungs-Lücke). Session archiviert.
 - 18.12.2026 14:14 UTC Health Check nach Ereignis: grün, keine Sperre (2ea13c1). Befund geprüft: Org-Skills laden jetzt mit Plugin-Präfix (z. B. `toolineo-bi:toolineo-bi`); der Hook sperrt so auch gelistete Org-Skills in edgeworks (exit 2), unter `anthropic-skills:` nicht. Session archiviert.
 - 21.12.2026 07:13 UTC Health Check nach Ereignis: grün, keine Sperre (d33ec83). Session archiviert.
+- 23.12.2026 Wochenlauf 06:53 UTC grün (cdd4373); danach Health Check nach Ereignis (neue Prüfung guard-current u. a.): grün, keine Sperre (940106f), Tagesdatei des Wochenlaufs erneut überschrieben. Session archiviert.
